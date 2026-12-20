@@ -167,6 +167,8 @@ $currencies = $stmt->fetchAll();
 
     <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/luxury-buttons.css?v=1">
     <link rel="stylesheet" href="<?= BASE_URL ?>/assets/css/typography.css?v=1">
+    <link rel="icon" type="image/x-icon" href="<?= BASE_URL ?>/assets/images/expense-tracker-favicon.ico">
+    <link rel="icon" type="image/png" href="<?= BASE_URL ?>/assets/images/expense-tracker-favicon.png">
 </head>
 
 <body>
