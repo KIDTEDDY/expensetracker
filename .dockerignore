@@ -1,0 +1,7 @@
+.git
+.gitignore
+.env
+.env.*
+*.backup
+public/test-db.php
+storage/logs/*.log

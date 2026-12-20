@@ -1,9 +1,13 @@
-
 <?php
 
 define('APP_NAME', 'Expense Tracker');
 
-define('BASE_URL', '/expensetracker/public');
+$baseUrl = getenv('BASE_URL');
+
+define(
+    'BASE_URL',
+    $baseUrl !== false ? rtrim($baseUrl, '/') : '/expensetracker/public'
+);
 
 define('ROOT_PATH', dirname(__DIR__, 2));
 
