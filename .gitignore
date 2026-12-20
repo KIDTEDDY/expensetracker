@@ -1,0 +1,38 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database configuration
+app/config/database.local.php
+
+# Logs
+storage/logs/*
+!storage/logs/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Dependencies
+vendor/
+
+# Local database backups
+*.sql.gz
+*.dump
+*.backup
+
+# Test and diagnostic pages
+public/test-db.php
+
+# Git
+.git/
+app/config/database.php.backup
+*.backup

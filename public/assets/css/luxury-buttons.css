@@ -1,0 +1,17 @@
+
+/* Only Back to Dashboard links */
+
+a.back-link {
+    background: transparent !important;
+    color: #d6b36a !important;
+    border: none !important;
+    text-decoration: none !important;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+a.back-link:hover {
+    background: transparent !important;
+    color: #f0d99d !important;
+    text-decoration: underline !important;
+}
