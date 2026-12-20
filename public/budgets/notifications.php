@@ -1,4 +1,3 @@
-
 <?php
 
 // Allow execution only through CLI.
