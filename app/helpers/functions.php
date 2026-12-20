@@ -1,4 +1,3 @@
-
 <?php
 
 // Redirect to another page
